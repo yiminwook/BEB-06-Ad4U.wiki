@@ -81,7 +81,7 @@
     <img src="./wiki_img/work_flow/1.frontend.png" alt="1.frontend.png" width="800"/>
   </p>
 
- ### Frontend
+ #### Frontend
 <br />
 
 1. 로그인 여부를 확인하여 Nav의 구성이 바뀝니다.
@@ -132,7 +132,7 @@
 
 ***
 
-### Backend
+#### Backend
 <br />
 
 1. 회원가입시 광고주와 크리에이터로 나누어서 회원가입을 진행합니다.
@@ -155,7 +155,7 @@ youtube 채널 정보를 최신화하기 위해 사용합니다.<br />
 
 ***
 
-### Smart contract
+#### Smart contract
 <br />
 
 1. Multi-Sig Wallet 배포
