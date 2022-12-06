@@ -1,4 +1,11 @@
-### Core Configuration
+# Advertisement For You (Ad4U)
+💎 Codestates Blockchain Engineering Bootcamp Final Project 
+<br />
+<br />
+<br />
+
+
+### ♻️ Core Configuration
 <p align="center">
   <img src="./wiki_img/core_configuration.png" alt="core_configuration.png" width="800"/>
 </p>
@@ -55,7 +62,7 @@
 ***
 <br />
 
-### Wire Frame
+### 🛠 Wire Frame
 <p align="center">
   <img src="./wiki_img/wire_frame/1.mainLogin.png" alt="1.mainLogin.png" width="800"/><br />
   <img src="./wiki_img/wire_frame/2.listDetail.png" alt="2.listDetail.png" width="800"/><br />
@@ -67,7 +74,7 @@
 ***
 <br />
 
-### Work Flow
+### 📝 Work Flow
 <br />
 
   <p align="center">
@@ -175,7 +182,8 @@ youtube 채널 정보를 최신화하기 위해 사용합니다.<br />
 ***
 <br />
 
-# Technical-Stack
+### 📦 Technical-Stack
+<br />
 
 <p align="center">
   Frontend
