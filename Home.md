@@ -1,13 +1,16 @@
 # Advertisement For You (Ad4U)
+
+[![Hits](https://hits.seeyoufarm.com/api/count/incr/badge.svg?url=https%3A%2F%2Fgithub.com%2Fcodestates-beb%2FBEB-06-Ad4U&count_bg=%23A285FD&title_bg=%23555555&icon=github.svg&icon_color=%23FFFFFF&title=AD4U+Hits+&edge_flat=false)](https://github.com/codestates-beb/BEB-06-Ad4U)<br />
 💎 Codestates Blockchain Engineering Bootcamp Final Project 
 <br />
 <br />
 <br />
 
-
 ### ♻️ Core Configuration
+<br />
+
 <p align="center">
-  <img src="./wiki_img/core_configuration.png" alt="core_configuration.png" width="800"/>
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/core_configuration.png" alt="core_configuration.png" width="800"/>
 </p>
 광고주가 크리에이터와 다중서명지갑을 생성하고 계약서를 생성한 후<br /> 
 이를 다중서명지갑 구성원들의 Confirm과 Revoke를 통해 계약을 마무리 짓는 전체 과정을 나타낸 그림입니다.
@@ -62,11 +65,14 @@
 ***
 <br />
 
+
 ### 🛠 Wire Frame
+<br />
+
 <p align="center">
-  <img src="./wiki_img/wire_frame/1.mainLogin.png" alt="1.mainLogin.png" width="800"/><br />
-  <img src="./wiki_img/wire_frame/2.listDetail.png" alt="2.listDetail.png" width="800"/><br />
-  <img src="./wiki_img/wire_frame/3.mypage.png" alt="3.mypage.png" width="800"/><br />
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/wire_frame/1.mainLogin.png" alt="1.mainLogin.png" width="800"/>
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/wire_frame/2.listDetail.png" alt="2.listDetail.png" width="800"/>
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/wire_frame/3.mypage.png" alt="3.mypage.png" width="800"/>
 </p>
 <br />
 <br />
@@ -77,12 +83,13 @@
 ### 📝 Work Flow
 <br />
 
-  <p align="center">
-    <img src="./wiki_img/work_flow/1.frontend.png" alt="1.frontend.png" width="800"/>
-  </p>
 
- #### Frontend
+<p align="center">
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/work_flow/1.frontend.png" alt="1.frontend.png" width="800"/>
+</p>
 <br />
+
+#### Frontend
 
 1. 로그인 여부를 확인하여 Nav의 구성이 바뀝니다.
     - 로그인되어있지 않은 경우, 프로필 이미지 대신에 로그인 버튼이 활성화가 됩니다.
@@ -131,6 +138,13 @@
         - **진행중**, **완료**, **파기**된 광고의 계약서를 다운받을 수 있습니다.
 
 ***
+<br />
+
+
+<p align="center">
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/work_flow/2.backend.png" alt="2.backend.png" width="800"/>
+</p>
+<br />
 
 #### Backend
 <br />
@@ -154,6 +168,12 @@ youtube 채널 정보를 최신화하기 위해 사용합니다.<br />
 8. 계약이 무사히 완료되면 양쪽의 confirm을 통해 계약을 완료할 수 있고 한 명이 revoke를 하면 계약을 파기할 수 있습니다.
 
 ***
+<br />
+
+<p align="center">
+  <img src="https://github.com/codestates-beb/BEB-06-Ad4U/blob/main/.github/wiki_img/work_flow/3.smart_contract.png" alt="3.smart_contract.png" width="800"/>
+</p>
+<br />
 
 #### Smart contract
 <br />
@@ -244,4 +264,3 @@ youtube 채널 정보를 최신화하기 위해 사용합니다.<br />
   <img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white">
   <img src="https://img.shields.io/badge/github-181717?style=for-the-badge&logo=github&logoColor=white">
 </p>
-<br />
